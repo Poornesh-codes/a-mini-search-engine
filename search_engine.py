@@ -3,10 +3,17 @@ import re
 class Vectorcompare:
     def concordance(self,document):
         count={}
+        STOPWORDS = {
+            "the","is","a","an","and","of",
+            "to","in","on","for","with",
+            "this","that","it","as","are"
+        }
         document=document.lower()
         document = re.sub(r'[^a-zA-Z0-9 ]', '', document)
         for word in document.split(" "):
-            if  word in count:
+            if word in STOPWORDS:
+                continue
+            elif  word in count:
                 count[word]+=1
             else:
                 count[word]=1
