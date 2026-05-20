@@ -59,7 +59,7 @@ Output:
 ## Run the Project
 
 ```bash
-python main.py
+python search_engine.py
 ```
 
 ---
