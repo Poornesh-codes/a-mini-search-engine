@@ -73,11 +73,3 @@ python main.py
 - Search Ranking
 
 ---
-
-## Future Improvements
-
-- TF-IDF
-- Stemming
-- Inverted Index
-- Fuzzy Search
-- Semantic Search
